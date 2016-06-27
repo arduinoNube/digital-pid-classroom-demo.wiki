@@ -1,5 +1,7 @@
 Welcome to the digital-pid-classroom-demo wiki!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fusr9eTceEo" frameborder="0" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fusr9eTceEo/0.jpg)](https://www.youtube.com/watch?v=fusr9eTceEo)
+
+https://youtu.be/fusr9eTceEo
 
 
